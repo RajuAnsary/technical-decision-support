@@ -1,0 +1,24 @@
+{
+  "name": "the-referee",
+  "version": "1.0.0",
+  "description": "Technical decision support system that provides neutral, multi-option analysis",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "web": "node src/server.js",
+    "dev": "node src/server.js",
+    "cli": "node src/index.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "type": "module",
+  "keywords": [
+    "decision-support",
+    "technical-analysis",
+    "trade-offs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
